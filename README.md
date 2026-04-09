@@ -1,4 +1,4 @@
-# Hi, I'm Mateo 👋
+# Hi, I'm Mateo
 
 Systems student & Software Developer  
 Interested in backend, APIs and scalable systems  
