@@ -1,4 +1,4 @@
-# Hi, I'm Mateo 👋
+# Hi, I'm Mateo 
 
 **Junior Developer · Montevideo, Uruguay**  
 
