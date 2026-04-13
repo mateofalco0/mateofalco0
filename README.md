@@ -23,7 +23,7 @@ SQL Server, and TDD.
 
 ## Tech Stack
 
-**Backend** → .NET 8 · C# · REST APIs · SQL Server · Entity Framework Core  
+**Backend** → .NET · C# · REST APIs · SQL Server · Entity Framework Core  
 **Frontend** → Angular · React · Next.js · TypeScript  
 **Tools** → Git · Docker · Postman · TDD  
 **Other** → JavaScript · Python · SQL
