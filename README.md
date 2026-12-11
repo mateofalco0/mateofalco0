@@ -1,23 +1,16 @@
 # Hi, I'm Mateo 
 
-**Junior Developer · Montevideo, Uruguay**  
+**Software Developer · Montevideo, Uruguay**  
 
 ---
 
 ## About me
 
-I build full-stack applications and I'm passionate about understanding 
-how systems work — not just writing code, but finding what breaks 
-and making it better.
+I'm a software developer at Silver River Software, working with Python, Django, TimescaleDB and AWS, including AWS IoT.
 
-I've had real exposure to production environments through my work 
-as an Operations Analyst, where I handled API integrations, incident 
-resolution, SQL queries, and data reconciliation. That experience 
-shaped how I think about reliability and problem-solving.
+My work covers backend development and process automation. I also develop with AI, building agents and RAG systems.
 
-In my studies I've built full-stack apps with **.NET 8** and **Angular**, 
-following Clean Architecture principles, using Entity Framework Core, 
-SQL Server, and TDD.
+Before that, as an Operations Analyst, I handled API integrations, incident resolution and SQL data reconciliation.
 
 ---
 
@@ -32,8 +25,8 @@ SQL Server, and TDD.
 
 ## Currently
 
-- Finishing my Bachelor's in Systems at ORT University
-- Looking for my first dev role
+- Software Developer at Silver River Software
+- Bachelor's Degree in Systems, ORT University
 
 ---
 
