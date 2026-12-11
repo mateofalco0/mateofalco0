@@ -10,7 +10,7 @@ I'm a software developer at Silver River Software, working with Python, Django, 
 
 My work covers backend development and process automation. I also develop with AI, building agents and RAG systems.
 
-Before that, as an Operations Analyst, I handled API integrations, incident resolution and SQL data reconciliation.
+I also work directly with clients: I listen to their needs, communicate clearly and turn them into solutions that add value to their business.
 
 ---
 
